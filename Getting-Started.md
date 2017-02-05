@@ -15,9 +15,17 @@ Every tutorial should contain at least 9 sections:
 
 ## Outline
 
+- [Concepts](#concepts)
+- [Procedure](#procedure )
+- [Summary](#summary)
+- [Further Reading](#further-reading)
+- [Appendix](#appendix)
+
 ## Concepts
 
-## Procedure
+### Procedure 
+
+Steps required to complete tutorial...
 
 ## Summary
 
@@ -58,7 +66,6 @@ A paragraph that introduces what technologies the user will learn to use in the 
 
 ## Outline
 
-- [Concepts](#concepts)
 - [1\. Procedure 1](#1-procedure-1)
 - [2\. Procedure 2](#2-procedure-2)
 - [3\. Procedure 3](#3-procedure-3)
@@ -67,8 +74,6 @@ A paragraph that introduces what technologies the user will learn to use in the 
 - [Summary](#summary)
 - [Further Reading](#further-reading)
 - [Appendix](#appendix)
-
-## Concepts
 
 The steps to actually complete the tutorial
 
