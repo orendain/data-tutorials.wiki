@@ -49,7 +49,7 @@ wget LINKME(/community/tut-series-demo-template.zip)
 wget LINKME(/community/tut-demo-template.zip)
 ~~~
 
-If you're not familiar with our structure for writing tutorials, visit [How to Write a Tutorial](https://github.com/orendain/tutorials/wiki/Getting-Started).
+If you're not familiar with our structure for writing tutorials, visit [How to Write a Tutorial](https://github.com/orendain/tutorials/wiki/How-to-Write-a-Tutorial).
 
 ### 2.2 Place Tutorial into Appropriate Location
 
