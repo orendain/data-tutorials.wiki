@@ -150,10 +150,6 @@ Important points you learned:
 
 - Whether you create a single tutorial or tutorial series, now you are aware of checking that the tutorial satisfies our tutorial checklist.
 
-- You also learned about the overall tree structure of the tutorial repository. If you are a contributor from the community, dump tutorials into the `tutorials/hortonworks` folder. If you are a partner of Hortonworks Inc, dump tutorials into `tutorials/partner`. 
-
-- The Big Data Tutorials community team has two tutorial demo zip packages for folks who want to create one tutorial or a tutorial series.
-
 ## Appendix B: New to Markdown?
 
 For quick reference material to get up to speed with Markdown, visit [Mastering Markdown](https://guides.github.com/features/mastering-markdown/).
