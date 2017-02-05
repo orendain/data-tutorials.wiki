@@ -1,4 +1,4 @@
-![Community_Logo]()
+![HCC_Community_Logo](https://scontent.fsnc1-4.fna.fbcdn.net/v/t1.0-9/16425715_10208898464407395_8664060637596918320_n.jpg?oh=1265db551f1c94c8c4b4201ef0949113&oe=59065A7D)
 
 ## Big Data Tutorials
 
