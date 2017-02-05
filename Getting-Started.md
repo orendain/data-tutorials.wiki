@@ -1,0 +1,160 @@
+## How to Write and Contribute a Tutorial
+
+An overview of specific criteria to follow when writing tutorials, how to download and use our demo tutorial template. We want the community to have the easiest time contributing tutorials.
+
+## Basic Tutorial Template for Only One Tutorial
+
+Every tutorial should contain at least 9 sections:
+
+~~~markdown
+# Title
+
+## Introduction
+
+## Prerequisites
+
+## Outline
+
+## Concepts
+
+## Procedure
+
+## Summary
+
+## Further Reading
+
+## Appendix
+~~~
+
+## When to Create a Tutorial Series?
+
+If the tutorial spans longer than 9 sections, we recommend the tutorial be separated into multiple sections. The format for these files is different. We suggest you have a file/folder tree structure:
+
+1\. Tutorial Intro File (specify all major prerequisites and an outline of all tutorials in that tutorial series)
+2\. Lab/Tutorial Files in which user interacts with HDP/HDF, may also have a tutorial concepts file
+3\. Assets Folder (includes any images, datasets, scripts)
+
+Example of **2\. Lab/Tutorial Files** Structure
+
+- Tutorial 1: Concepts (Optional)
+- Tutorial 2: Sets up HDP/HDF Environment for their Particular Use Case
+- Tutorial 3: Use Data Analytics Engine (ex: hive, storm, spark) to process data
+
+## Basic Template for each Tutorial in a Tutorial Series
+
+Tutorials 1 - 3 in the above example should follow the page structure as indicated below:
+
+~~~markdown
+# Tutorial Title
+
+## Introduction
+
+A paragraph that introduces what technologies the user will learn to use in the tutorial to solve the problem for their particular use case.
+
+## Prerequisites
+
+- [Downloaded and installed Hortonworks HDP Sandbox](http://hortonworks.com/products/hortonworks-sandbox/#install)
+- Specify time to complete tutorial
+
+## Outline
+
+- [Concepts](#concepts)
+- [1\. Procedure 1](#1-procedure-1)
+- [2\. Procedure 2](#2-procedure-2)
+- [3\. Procedure 3](#3-procedure-3)
+- [4\. Procedure 4](#4-procedure-4)
+- [5\. Procedure 5](#5-procedure-5)
+- [Summary](#summary)
+- [Further Reading](#further-reading)
+- [Appendix](#appendix)
+
+## Concepts
+
+The steps to actually complete the tutorial
+
+### 1\. Procedure 1
+
+Do this
+
+download dataset
+
+~~~bash
+wget LINKME(/assets/data/dataset.csv)
+~~~
+
+process data (sql script is an example)
+
+~~~sql
+CREATE TABLE dataset_example;
+~~~
+
+show visual of your step
+
+![picture_of_step1](/assets/tutorial/picture_of_step1.png)
+
+### 2\. Procedure 2
+
+### 3\. Procedure 3
+
+### 4\. Procedure 4
+
+### 5\. Procedure 5
+
+## Summary
+
+Congratulations you've now finished your first tutorial in the series! Include a review of the tools they now know how to use.
+
+## Further Reading
+
+## Appendix
+
+- A
+- B
+- C
+~~~
+
+## Tutorial Tree Structure in Repository
+
+All tutorials that are built by members of Hortonworks Inc. or the community should go into folder:
+
+~~~bash
+tutorials/hortonworks
+~~~
+
+Companies who are partners of Hortonworks Inc and build tutorials should place them to folder:
+
+~~~bash
+tutorials/partner
+~~~
+
+## Download Tutorial Demo Zip Packages
+
+### Folks interested to Build Tutorial Series
+
+**Example template for Tutorial Series** includes all necessary folders (assets, images, data), tutorial intro file and 1 generic tutorial file that can be copied to acquire the necessary amount of tutorials in your series. You can also create a concepts tutorial since the page structure is similar to the rest of the procedure tutorials.
+
+Download our **Tutorial Series Starter Package**:
+
+~~~bash
+wget LINKME(/community/tut-series-demo-template.zip)
+~~~
+
+### Folks interested to Build One Tutorial
+
+**Example template for One tutorial** includes all necessary folders
+
+~~~bash
+wget LINKME(/community/tut-demo-template.zip)
+~~~
+
+## Summary
+
+Important points you learned:
+
+- If you create one tutorial, the basic page structure should include: title, introduction, prerequisites, Outline, Concepts, Procedure, Summary, Further Reading, Appendix
+
+- If you create a tutorial series, the basic file/folder tree structure should include: a tutorial intro file, a generic tutorial procedure file and an assets folder.
+
+- You also learned about the overall tree structure of the tutorial repository. If you are a contributor from the community, dump tutorials into the `tutorials/hortonworks` folder. If you are a partner of Hortonworks Inc, dump tutorials into `tutorials/partner`. 
+
+- The Big Data Tutorials community team has two tutorial demo zip packages for folks who want to create one tutorial or a tutorial series.
