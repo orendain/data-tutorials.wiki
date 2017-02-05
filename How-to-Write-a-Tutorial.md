@@ -140,40 +140,6 @@ Every tutorial should satisfy this checklist:
 
 Therefore, we can guarantee the content in our tutorials will be great!
 
-## 5\. Tutorial Tree Structure in Repository
-
-All tutorials that are built by members of Hortonworks Inc. or the community should go into folder:
-
-~~~bash
-tutorials/hortonworks
-~~~
-
-Companies who are partners of Hortonworks Inc and build tutorials should place them to folder:
-
-~~~bash
-tutorials/partner
-~~~
-
-## 6\. Download Tutorial Demo Zip Packages
-
-### Folks interested to Build Tutorial Series (Option 1)
-
-**Example template for Tutorial Series** includes all necessary folders (assets, images, data), tutorial intro file and 1 generic tutorial file that can be copied to acquire the necessary amount of tutorials in your series. You can also create a concepts tutorial since the page structure is similar to the rest of the procedure tutorials.
-
-Download our **Tutorial Series Starter Package**:
-
-~~~bash
-wget LINKME(/community/tut-series-demo-template.zip)
-~~~
-
-### Folks interested to Build One Tutorial (Option 2)
-
-**Example template for One tutorial** includes all necessary folders
-
-~~~bash
-wget LINKME(/community/tut-demo-template.zip)
-~~~
-
 ## Summary
 
 Important points you learned:
