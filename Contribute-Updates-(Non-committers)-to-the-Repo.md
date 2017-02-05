@@ -12,7 +12,7 @@ If you're a user who's looking to contribute a new tutorial to **Big Data Tutori
 - 1\. Fork Big Data Tutorials Repo
 - 2\. Create a New Tutorial (Optional)
 - 3\. Fix Issues with Existing Tutorials (Optional)
-- 4\. Contribute a Updates to the Repository
+- 4\. Contribute Updates to the Repository
 - 5\. Committer Reviews Your Submission
 - Summary
 - Appendix A: New to Github?
