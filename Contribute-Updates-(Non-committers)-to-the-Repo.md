@@ -10,8 +10,8 @@ If you're a user who's looking to contribute a new tutorial to **Big Data Tutori
 
 - Process to Contribute to Big Data Tutorials Repo
 - 1\. Fork Big Data Tutorials Repo
-- 2\. Create a New Tutorial (Optional)
-- 3\. Fix Issues with Existing Tutorials (Optional)
+- 2\. Create a New Tutorial (Case)
+- 3\. Fix Issues with Existing Tutorials (Case)
 - 4\. Contribute Updates to the Repository
 - 5\. Committer Reviews Your Submission
 - Summary
@@ -25,15 +25,15 @@ The steps will be explained with the assumptions you know how to use github. If 
 
 1\. **Fork** the repository or open it in Github Desktop: `hortonworks/big-data-tutorials`
 
-### 2\. Create a New Tutorial (Optional)
+### 2\. Create a New Tutorial (Case)
 
 1\. We recommend you download one of our **Tutorial Demo Template Zip Packages**. There are two packages: one for folks who want to create a single tutorial, the other for creating a tutorial series.
 
-2\. Name the folder to your liking and move it to the tutorial repo location under `big-data-tutorials/tutorials/hortonworks` on your local machine. If you're not familiar with our structure for writing tutorials, visit [How to Write a Tutorial](https://github.com/orendain/tutorials/wiki/Getting-Started).
+2\. Name the folder to your liking and move it to your forked repo in location under `big-data-tutorials/tutorials/hortonworks` on your local machine. If you're not familiar with our structure for writing tutorials, visit [How to Write a Tutorial](https://github.com/orendain/tutorials/wiki/Getting-Started).
 
-### 3\. Fix Issues with Existing Tutorials (Optional)
+### 3\. Fix Issues with an Existing Tutorial (Case)
 
-As you finish making updates(fixing bugs, adding enhancements) to existing tutorials, verify that your updates satisfy the **contributor checklist**:
+As you finish making updates(fixing bugs, adding enhancements) to existing tutorial, verify that your updates satisfy the **contributor checklist**:
 
 - [ ] Tutorial(s) currently working are linked in `README.md` file located under `/big-data-tutorials/tutorials/`
 - [ ] Issue (a.k.a task) has been created
