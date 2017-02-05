@@ -50,17 +50,19 @@ You now know the process on how to contribute updates to our Big Data Tutorials 
 
 If you are new to github, below is list of references to learn how to use github on the web from getting started with version control technology to contributing to open source projects. These references should help you to build the necessary fundamentals, so you know how to fork repositories, submit pull requests and file bugs.
 
-1\. For a quick reference on how to get started with Github, visit [Hello World](https://guides.github.com/activities/hello-world/)
+### Learn Github Process on Web (Option 1)
 
-2\. For a quick reference on how to contribute to open source projects, visit [Contributing to Open Source on Github](https://guides.github.com/activities/contributing-to-open-source/)
+1\. Learn to get started with Github, visit [Hello World](https://guides.github.com/activities/hello-world/)
 
-3\. For a quick reference on learning how to contribute to open source projects with forking, visit [Forking Projects](https://guides.github.com/activities/forking/)
+2\. Learn to contribute to open source projects, visit [Contributing to Open Source on Github](https://guides.github.com/activities/contributing-to-open-source/)
 
-For a quick reference on how to keep track of tasks, enhancements, and bugs(issues) for open source projects, visit [Mastering Issues](https://guides.github.com/features/issues/)
+3\. Learn how to contribute to open source projects with forking, visit [Forking Projects](https://guides.github.com/activities/forking/)
+
+4\. Learn to keep track of tasks, enhancements, and bugs(issues) for open source projects, visit [Mastering Issues](https://guides.github.com/features/issues/)
 
 You can also contribute to github projects on the web from your computer using Github Desktop.
 
-**Github Desktop**
+### Learn Github Process on Github Desktop (Option 2)
 
 Github Desktop is a way for you to make changes to open source projects on your local machine and contribute those updates to the web. Github Desktop is a substitute for git, you can use the graphic interface in place of CLI.
 
