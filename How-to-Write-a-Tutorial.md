@@ -69,18 +69,26 @@ Example of **2\. Lab/Tutorial Files** Structure
 Tutorials 1 - 3 in the above example should follow the page structure as indicated below:
 
 ~~~markdown
-# Tutorial Title
+# Tutorial (or Concepts) Title
 
 ## Introduction
 
+{Case 1: Follow Paragraph Suggestion if writing a hands-on tutorial}
+
 A paragraph that introduces what technologies the user will learn to use in the tutorial to solve the problem for their particular use case.
 
-## Prerequisites
+{Case 2: Follow Paragraph Suggestion if writing a concepts tutorial}
+
+A paragraph that introduces essential concept keywords necessary for user to get the most out of the tutorial. By the end of the concepts section, the user should be able to define {big-data-tool-name}. Let them know they will be able to explain the process on how to use the technology (in regards to how you are having them use the tool). Let them know they will learn the fundamental knowledge, so it will be easier for them to referring to the actual documentation.
+
+## Prerequisites (Only needed for hands-on tutorials)
 
 - [Downloaded and installed Hortonworks HDP Sandbox](http://hortonworks.com/products/hortonworks-sandbox/#install)
 - Specify time to complete tutorial
 
 ## Outline
+
+{Each procedure should start with an action verb. Ex: Install, Create, Implement, etc}
 
 - [1\. Procedure 1](#1-procedure-1)
 - [2\. Procedure 2](#2-procedure-2)
@@ -89,21 +97,24 @@ A paragraph that introduces what technologies the user will learn to use in the 
 - [5\. Procedure 5](#5-procedure-5)
 - [Summary](#summary)
 - [Further Reading](#further-reading)
-- [Appendix](#appendix)
+- [Appendix A: Troubleshoot](#appendix-a-troubleshoot)
+- [Appendix B: Extra Features](#appendix-b-extra-features)
 
 The steps to actually complete the tutorial
 
 ### 1\. Procedure 1
 
-Do this
+Explanation or Instructions (ex: `inline code field`)
 
-ex: download dataset (shell script)
+[necessary_link](http://necessary_link)
 
-ex: process data (sql script is an example)
-
-ex: show visual of your step
+| Attributes  | Value  |
+|:---|---:|
+| Attribute_name  | `Regex Expression, file path, etc.` |
 
 ![picture_of_step1](/assets/tutorial/picture_of_step1.png)
+
+> Note: Catch users attention about image, command, or key concept
 
 ### 2\. Procedure 2
 
@@ -119,11 +130,19 @@ Congratulations you've now finished your first tutorial in the series! Include a
 
 ## Further Reading
 
-## Appendix
+- tutorial does not go as in depth as documentation, so we suggest you include links to all documents you may have utilized to build the tutorial
+- [resource_1_name](http://link to resource 1)
+- [resource_2_name](http://link to resource 2)
 
-- A
-- B
-- C
+## Appendix A: Troubleshoot
+
+Any issues you may have resolved while figuring out how to build demo in tutorial. Either include possible solutions to issues that may occur or point users to helpful links in case they run into problems.
+
+## Appendix B: Extra Features
+
+Include any other interesting features of the big data tool you are using.
+
+Example: when learning to build a NiFi flow, we included the necessary steps required to process the data. NiFi has an extra feature to add labels to your flow to make it easier to follow.
 ~~~
 
 Once you're done creating the tutorials, you should review the tutorial checklist.
