@@ -88,6 +88,10 @@ Once your submission checks out fine with no bugs, the committer will merge your
 ## Summary
 You now know the process on how to contribute updates to our Big Data Tutorials Repo and how those updates are merged.
 
+You also learned about the overall tree structure of the tutorial repository. If you are a contributor from the community, dump tutorials into the `tutorials/hortonworks` folder. If you are a partner of Hortonworks Inc, dump tutorials into `tutorials/partner`. 
+
+The Big Data Tutorials community team has two tutorial demo zip packages for folks who want to create one tutorial or a tutorial series.
+
 ## Appendix A: New to Github?
 
 If you are new to github, below is list of references to learn how to use github on the web from getting started with version control technology to contributing to open source projects. These references should help you to build the necessary fundamentals, so you know how to fork repositories, submit pull requests and file bugs.
