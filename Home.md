@@ -29,4 +29,4 @@ Read through our quick guides:
 ## Already a Repo Committer?
 Check out our guidelines for contributing and editing tutorials:
 
-- [Contribute Updates to the Repo (Committers)](#)
+- [Contribute Updates to the Repo (Committers)](https://github.com/orendain/tutorials/wiki/Contribute-Updates-to-the-Repo-(Committers))
