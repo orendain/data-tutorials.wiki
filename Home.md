@@ -14,7 +14,7 @@ If you encounter problems that prevent you from completing a tutorial, head over
 
 Other option, file an issue and we will do our best to resolve it!
 
-## Interested in Contributing A Tutorial to The Community?
+## Interested in Contributing Updates to The Repo?
 
 Create new tutorial(s), fix issue(s), or update a tutorial to be compatible with HDP/HDF.
 
