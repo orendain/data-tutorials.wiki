@@ -1,0 +1,67 @@
+## Introduction
+
+If you're a user who's looking to contribute a new tutorial to **Big Data Tutorials** repository or a fix for a tutorial, then you've found the right page!
+
+## Prerequisites
+
+- Experience with Github. If folks lack this experience, Appendix A has plenty of resources to help you get up to speed.
+
+## Outline
+
+- Process to Contribute to Big Data Tutorials Repo
+- 1\. Fork Big Data Tutorials Repo
+- 2\. Create a New Tutorial (Optional)
+- 3\. Fix Issues with Existing Tutorials (Optional)
+- 4\. Contribute a Updates to the Repository
+- 5\. Committer Reviews Your Submission
+- Summary
+- Appendix A: New to Github?
+
+## Process to Contribute to Big Data Tutorials Repo
+
+The steps will be explained with the assumptions you know how to use github. If you are not familiar with github, head to the Appendix A, which has links to resources to help you get up to speed with this version control system. Else, continue to follow the steps below.
+
+### 1\. Fork Big Data Tutorials Repo
+
+1\. **Fork** the repository or open it in Github Desktop: `hortonworks/big-data-tutorials`
+
+### 2\. Create a New Tutorial (Optional)
+
+1\. We recommend you download one of our **Tutorial Demo Template Zip Packages**. There are two packages: one for folks who want to create a single tutorial, the other for creating a tutorial series.
+
+2\. Name the folder to your liking and move it to the tutorial repo location under `big-data-tutorials/tutorials/hortonworks` on your local machine. For more information on how to write a tutorial, visit [How to Write a Tutorial](#).
+
+### 3\. Fix Issues with Existing Tutorials (Optional)
+
+1\. As you finish making changes to existing tutorials, verify that your updates satisfy the **contributor checklist**:
+
+### 4\. Contribute a Updates to the Repository
+
+1\. Once you are done making your changes to the repository, submit a **pull request** to the `master` branch of our `big-data-tutorials` repository using your forked repository. The `master` branch has the latest updates on all our projects.
+
+### 5\. Committer Reviews Your Submission
+
+Once your submission checks out fine with no bugs, the committer will merge your updates to our repository's `master` branch.
+
+## Summary
+You now know the process on how to contribute updates to our Big Data Tutorials Repo and how those updates are merged.
+
+## Appendix A: New to Github?
+
+If you are new to github, below is list of references to learn how to use github on the web from getting started with version control technology to contributing to open source projects. These references should help you to build the necessary fundamentals, so you know how to fork repositories, submit pull requests and file bugs.
+
+1\. For a quick reference on how to get started with Github, visit [Hello World](https://guides.github.com/activities/hello-world/)
+
+2\. For a quick reference on how to contribute to open source projects, visit [Contributing to Open Source on Github](https://guides.github.com/activities/contributing-to-open-source/)
+
+3\. For a quick reference on learning how to contribute to open source projects with forking, visit [Forking Projects](https://guides.github.com/activities/forking/)
+
+For a quick reference on how to keep track of tasks, enhancements, and bugs(issues) for open source projects, visit [Mastering Issues](https://guides.github.com/features/issues/)
+
+You can also contribute to github projects on the web from your computer using Github Desktop.
+
+**Github Desktop**
+
+Github Desktop is a way for you to make changes to open source projects on your local machine and contribute those updates to the web. Github Desktop is a substitute for git, you can use the graphic interface in place of CLI.
+
+For a quick reference for getting started with Github Desktop, visit [Getting Started with Github Desktop](https://help.github.com/desktop/guides/getting-started/)
