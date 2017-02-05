@@ -10,7 +10,7 @@ Begin Your Data Journey
 
 ## Facing Issues with Tutorials?
 
-If you encounter problems that prevent you from completing a tutorial, head over to [Hortonworks Community Connection](https://community.hortonworks.com/spaces/81/sandbox-track.html?type=question).
+If you encounter problems that prevent you from completing a tutorial, head over to [Hortonworks Community Connection](https://community.hortonworks.com/spaces/81/sandbox-track.html?type=question). Every tutorial is associated with an **HCC tutorial forum** and folks from the community will respond to your queries promptly. 
 
 Other option, file an issue and we will do our best to resolve it!
 
