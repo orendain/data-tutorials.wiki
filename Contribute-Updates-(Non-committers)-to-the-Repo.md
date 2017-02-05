@@ -23,13 +23,49 @@ The steps will be explained with the assumptions you know how to use github. If 
 
 ### 1\. Fork Big Data Tutorials Repo
 
-1\. **Fork** the repository or open it in Github Desktop: `hortonworks/big-data-tutorials`
+**Fork** the repository or open it in Github Desktop: `hortonworks/big-data-tutorials`
 
 ### 2\. Create a New Tutorial (Case)
 
-1\. We recommend you download one of our **Tutorial Demo Template Zip Packages**. There are two packages: one for folks who want to create a single tutorial, the other for creating a tutorial series.
+We recommend you download one of our **Tutorial Demo Template Zip Packages**. There are two packages: one for folks who want to create a single tutorial, the other for creating a tutorial series.
 
-2\. Name the folder to your liking and move it to your forked repo in location under `big-data-tutorials/tutorials/hortonworks` on your local machine. If you're not familiar with our structure for writing tutorials, visit [How to Write a Tutorial](https://github.com/orendain/tutorials/wiki/Getting-Started).
+### 2.1 Download Tutorial Demo Zip Packages
+
+#### Folks interested to Build Tutorial Series (Case 1)
+
+**Example template for Tutorial Series** includes all necessary folders (assets, images, data), tutorial intro file and 1 generic tutorial file that can be copied to acquire the necessary amount of tutorials in your series. You can also create a concepts tutorial since the page structure is similar to the rest of the procedure tutorials.
+
+Download our **Tutorial Series Starter Package**:
+
+~~~bash
+wget LINKME(/community/tut-series-demo-template.zip)
+~~~
+
+### Folks interested to Build One Tutorial (Case 2)
+
+**Example template for One tutorial** includes all necessary folders
+
+~~~bash
+wget LINKME(/community/tut-demo-template.zip)
+~~~
+
+If you're not familiar with our structure for writing tutorials, visit [How to Write a Tutorial](https://github.com/orendain/tutorials/wiki/Getting-Started).
+
+### 2.2 Place Tutorial into Appropriate Location
+
+Name the folder to your liking. 
+
+**Case 1:** If you are a member of Hortonworks Inc. or the community, move the tutorial to your forked repo in location under:
+
+~~~bash
+big-data-tutorials/tutorials/hortonworks
+~~~
+
+**Case 2:** Companies who are partners of Hortonworks Inc and build tutorials should place them to folder:
+
+~~~bash
+big-data-tutorials/tutorials/partner
+~~~
 
 ### 3\. Fix Issues with an Existing Tutorial (Case)
 
