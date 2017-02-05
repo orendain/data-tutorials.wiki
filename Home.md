@@ -14,7 +14,7 @@ If you encounter problems that prevent you from completing a tutorial, head over
 
 Other option, file an issue and we will do our best to resolve it!
 
-## Have Experience with Data Analytics? Contribute A Tutorial to The Community
+## Interested in Contributing A Tutorial to The Community?
 
 Create new tutorial(s), fix issue(s), or update a tutorial to be compatible with HDP/HDF.
 
@@ -29,3 +29,15 @@ For those interested in a more in-depth guide:
 - How to Write and Contribute a Tutorial
 - Review Check Tutorial Checklist
 - Contribute Fixes to Tutorials (Non-committers)
+
+## New to Github?
+
+Read this guide to learn to setup Github Desktop:
+
+[Getting Started with Github Desktop](https://help.github.com/desktop/guides/getting-started/)
+
+Learn to contribute to open source projects with Github Desktop:
+
+[Contributing to Projects with Github Desktop](https://help.github.com/desktop/guides/contributing/)
+
+For folks who prefer git command line, feel free to go with your preference.
