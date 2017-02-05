@@ -6,7 +6,7 @@ Hortonworks created **Big Data Tutorials** out of inspiration from the open sour
 
 ## New To Big Data and Want to Learn?
 
-**Begin Your Data Journey**
+Begin Your Data Journey
 
 ## Facing Issues with Tutorials?
 
