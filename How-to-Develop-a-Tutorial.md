@@ -265,6 +265,8 @@ Important points you learned:
 
 - If you create a tutorial series, the basic file/folder tree structure should include: a tutorial intro file, a generic tutorial procedure file and an assets folder.
 
+- Every tutorial should follow our tutorial folder tree structure to prevent broken links to your datasets, scripts and images. Therefore, users can smoothly go through your tutorial.
+
 - Whether you create a single tutorial or tutorial series, now you are aware of checking that the tutorial satisfies our tutorial checklist.
 
 ## Appendix A: New to Markdown?
