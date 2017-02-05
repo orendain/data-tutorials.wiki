@@ -20,7 +20,7 @@ An overview of specific criteria to follow when writing tutorials, how to downlo
 
 ## 1\. Create Basic Tutorial Template for Only One Tutorial (Case 1)
 
-Every tutorial should contain at least 9 sections:
+Every tutorial should contain at least 9 sections (Title, Introduction, Prerequisites, Outline, Concepts, Procedure, Summary, Further Reading and Appendix):
 
 ~~~markdown
 # Title
