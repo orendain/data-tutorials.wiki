@@ -20,24 +20,8 @@ Create new tutorial(s), fix issue(s), or update a tutorial to be compatible with
 
 Big Data Tutorials is an open source repository of tutorials. It's developed and maintained on Github and published onto the Hortonworks Tutorials site.
 
-## How to begin?
+## How to begin Contributing to the Repo?
 
-- Download the [Demo Tutorial Template](https://github.com/hortonworks/tutorials/wiki/Basic-New-Tutorial-Template) and read the 10 minute README section.
-
-For those interested in a more in-depth guide:
-- Getting Started
-- How to Write and Contribute a Tutorial
-- Review Check Tutorial Checklist
-- Contribute Fixes to Tutorials (Non-committers)
-
-## New to Github?
-
-Read this guide to learn to setup Github Desktop:
-
-[Getting Started with Github Desktop](https://help.github.com/desktop/guides/getting-started/)
-
-Learn to contribute to open source projects with Github Desktop:
-
-[Contributing to Projects with Github Desktop](https://help.github.com/desktop/guides/contributing/)
-
-For folks who prefer git command line, feel free to go with your preference.
+Read through our quick guides:
+- 1\. Contribute Updates (Non-committers) to the Repo
+- 2\. How to Write a Tutorial
