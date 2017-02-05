@@ -9,16 +9,16 @@ An overview of specific criteria to follow when writing tutorials, how to downlo
 
 ## Outline
 
-- 1\. Create Basic Tutorial Template for Only One Tutorial (Option 1)
-- 2\. When to Create a Tutorial Series?
-- 3\. Create Basic Tutorial Template in Tutorial Series (Option 2)
+- 1\. Create Basic Tutorial Template for Only One Tutorial (Case 1)
+- 2\. When to Create a Tutorial Series? (Case 2)
+- 3\. Create Basic Tutorial Template in Tutorial Series
 - 4\. Checklist for Finalizing a Written Tutorial
 - 5\. Tutorial Tree Structure in Repository
 - 6\. Download Tutorial Demo Zip Packages
 - Summary
 - Appendix A: New to Markdown?
 
-## 1\. Create Basic Tutorial Template for Only One Tutorial (Option 1)
+## 1\. Create Basic Tutorial Template for Only One Tutorial (Case 1)
 
 Every tutorial should contain at least 9 sections:
 
@@ -50,13 +50,56 @@ Steps required to complete tutorial...
 ## Appendix
 ~~~
 
-## 2\. When to Create a Tutorial Series?
+## 2\. When to Create a Tutorial Series? (Case 2)
 
 If the tutorial spans longer than 9 sections, we recommend the tutorial be separated into multiple sections. The format for these files is different. We suggest you have a file/folder tree structure:
 
 1\. Tutorial Intro File (specify all major prerequisites and an outline of all tutorials in that tutorial series)
+
 2\. Lab/Tutorial Files in which user interacts with HDP/HDF, may also have a tutorial concepts file
-3\. Assets Folder (includes any images, datasets, scripts)
+
+3\. Tutorial Folder Tree Structure (images, datasets, scripts go into assets folder)
+
+Example of **1\. Tutorial Intro File** Structure
+
+## 2.1\. Create Tutorial Intro Template File in Tutorial Series 
+
+~~~markdown
+# Tutorial Series Title
+
+Compatible with HDP/HDF {version} as of {date}
+
+## Introduction
+
+Brief intro to how the user will learn to use the tool throughout the tutorial series to solve a problem or for particular use case.
+
+## Objectives
+
+Learning outcomes by completing this tutorial series:
+- better understand {big_data_tool_name} fundamental concepts
+
+## Prerequisites
+
+Required hardware or software needed for tutorial series
+- Hortonworks HDP Sandbox
+- Windows 10 Users make sure to have bash shell installed
+
+## Tutorial Series Outline
+
+Outline of what will be learned in each tutorial of the series.
+
+{Suggestion: A good flow for tutorial structure is to have the Tutorial 1 be the setup of the environment for the tool. Tutorial 2 and onward are for different data processing. You can also have a Tutorial after Tutorial 2 that builds an application by using the data that was processed on the backend.}
+
+**{Tutorial_name_1}** - Set Up Environment for Your Big Data Tool
+
+**{Tutorial_name_2}** - Perform a particular feature of Big Data Tool to do data processing
+
+**{Tutorial_name_3}** - Perform a another feature of Big Data Tool
+
+...
+
+**{Tutorial_name_N}** - Maybe you want to Deploy the enriched data to a web application
+~~~
 
 Example of **2\. Lab/Tutorial Files** Structure
 
@@ -64,7 +107,7 @@ Example of **2\. Lab/Tutorial Files** Structure
 - Tutorial 2: Sets up HDP/HDF Environment for their Particular Use Case
 - Tutorial 3: Use Data Analytics Engine (ex: hive, storm, spark) to process data
 
-## 3\. Create Basic Tutorial Template in Tutorial Series (Option 2)
+## 2.2\. Create Basic Tutorial Template in Tutorial Series
 
 Tutorials 1 - 3 in the above example should follow the page structure as indicated below:
 
@@ -145,6 +188,54 @@ Include any other interesting features of the big data tool you are using.
 Example: when learning to build a NiFi flow, we included the necessary steps required to process the data. NiFi has an extra feature to add labels to your flow to make it easier to follow.
 ~~~
 
+## 2.3 Tutorial Folder Tree Structure
+
+Example of **3\. Tutorial Folder** Tree Structure
+
+You should be familiar with the tree structure for a tutorial folder because that affects the images, links to your scripts and datasets working correctly in the tutorial. Ultimately, the tutorial directory tree structure can break your tutorial if used incorrectly.
+
+When you create a new tutorial, follow our tree structure: 
+
+~~~markdown
+ |-- your-new-tutorial
+                    |-- new-tut-intro.md
+                    |-- new-tut-1.md
+                    |-- new-tut-2.md
+                    |-- more-tutorials...
+                    |-- new-tut-N.md
+                        |-- assets
+                            |-- randomly-named-image.jpg
+                            |-- worldly-data-set.zip
+                            |-- automation.sh
+~~~
+
+Once you finished writing your tutorial and everything functions correctly, depending on your tool HDP2.5, HDF or crossplatform, you should place your tutorial into either `hdp-2.5`, `hdf`, `crossplatform` folder. All three of these folders are located in `/big-data-tutorials/hortonworks/`. Refer to example `your-new-tutorial` folder:
+
+~~~markdown
+/big-data-tutorials
+|-- tutorials
+    |
+    |-- hortonworks
+        |
+        |-- hdp
+            |--hpd-2.5
+                |-- your-new-tutorial
+                    |-- new-tut-intro.md
+                    |-- new-tut-1.md
+                    |-- new-tut-2.md
+                    |-- more-tutorials...
+                    |-- new-tut-N.md
+                        |-- assets
+                            |-- randomly-named-image.jpg
+                            |-- worldly-data-set.zip
+                            |-- automation.sh
+        |-- hdf (like hdp directory)
+        |-- crossplatform (like hdp directory)
+    |-- partners (like hortonworks directory)
+    |-- community (like hortonworks directory)
+|-- README.md
+~~~
+
 Once you're done creating the tutorials, you should review the tutorial checklist.
 
 ## 4\. Checklist for Finalizing a Written Tutorial
@@ -152,9 +243,8 @@ Once you're done creating the tutorials, you should review the tutorial checklis
 Every tutorial should satisfy this checklist:
 
 - [ ] Tutorial follows our page structure conventions
-- [ ] Checked for typos in the tutorial
-- [ ] All images are present under assets
-- [ ] Any datasets are linked under the `data` folder's README
+- [ ] Checked for typos, broken links, missing images in the tutorial
+- [ ] All images, datasets, scripts are present under assets
 - [ ] You've successfully tested the tutorial
 
 Therefore, we can guarantee the content in our tutorials will be great!
