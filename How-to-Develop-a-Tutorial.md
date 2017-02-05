@@ -163,7 +163,7 @@ Explanation or Instructions (ex: `inline code field`)
 |:---|---:|
 | Attribute_name  | `Regex Expression, file path, etc.` |
 
-![picture_of_step1](/assets/tutorial/picture_of_step1.png)
+![picture_of_step1](/assets/picture_of_step1.png)
 
 > Note: Catch users attention about image, command, or key concept
 
