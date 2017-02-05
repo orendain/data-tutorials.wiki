@@ -16,7 +16,7 @@ An overview of specific criteria to follow when writing tutorials, how to downlo
 - 5\. Tutorial Tree Structure in Repository
 - 6\. Download Tutorial Demo Zip Packages
 - Summary
-- Appendix B: New to Markdown?
+- Appendix A: New to Markdown?
 
 ## 1\. Create Basic Tutorial Template for Only One Tutorial (Option 1)
 
@@ -169,6 +169,6 @@ Important points you learned:
 
 - Whether you create a single tutorial or tutorial series, now you are aware of checking that the tutorial satisfies our tutorial checklist.
 
-## Appendix B: New to Markdown?
+## Appendix A: New to Markdown?
 
 For quick reference material to get up to speed with Markdown, visit [Mastering Markdown](https://guides.github.com/features/mastering-markdown/).
