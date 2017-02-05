@@ -196,7 +196,7 @@ You should be familiar with the tree structure for a tutorial folder because tha
 
 When you create a new tutorial, follow our tree structure: 
 
-~~~markdown
+~~~bash
  |-- your-new-tutorial
                     |-- new-tut-intro.md
                     |-- new-tut-1.md
@@ -211,7 +211,7 @@ When you create a new tutorial, follow our tree structure:
 
 Once you finished writing your tutorial and everything functions correctly, depending on your tool HDP2.5, HDF or crossplatform, you should place your tutorial into either `hdp-2.5`, `hdf`, `crossplatform` folder. All three of these folders are located in `/big-data-tutorials/hortonworks/`. Refer to example `your-new-tutorial` folder:
 
-~~~markdown
+~~~bash
 /big-data-tutorials
 |-- tutorials
     |
