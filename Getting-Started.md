@@ -1,4 +1,4 @@
-## How to Write and Contribute a Tutorial
+## How to Write a Tutorial
 
 An overview of specific criteria to follow when writing tutorials, how to download and use our demo tutorial template. We want the community to have the easiest time contributing tutorials.
 
@@ -105,6 +105,20 @@ Congratulations you've now finished your first tutorial in the series! Include a
 - C
 ~~~
 
+Once you're done creating the tutorials, you should review the tutorial checklist.
+
+## Tutorial Checklist
+
+Every tutorial should satisfy this checklist:
+
+- [ ] Tutorial follows our page structure conventions
+- [ ] Checked for typos in the tutorial
+- [ ] All images are present under assets
+- [ ] Any datasets are linked under the `data` folder's README
+- [ ] You've successfully tested the tutorial
+
+Therefore, we can guarantee the content in our tutorials will be great!
+
 ## Tutorial Tree Structure in Repository
 
 All tutorials that are built by members of Hortonworks Inc. or the community should go into folder:
@@ -146,6 +160,8 @@ Important points you learned:
 - If you create one tutorial, the basic page structure should include: title, introduction, prerequisites, Outline, Concepts, Procedure, Summary, Further Reading, Appendix
 
 - If you create a tutorial series, the basic file/folder tree structure should include: a tutorial intro file, a generic tutorial procedure file and an assets folder.
+
+- Whether you create a single tutorial or tutorial series, now you are aware of checking that the tutorial satisfies our tutorial checklist.
 
 - You also learned about the overall tree structure of the tutorial repository. If you are a contributor from the community, dump tutorials into the `tutorials/hortonworks` folder. If you are a partner of Hortonworks Inc, dump tutorials into `tutorials/partner`. 
 
