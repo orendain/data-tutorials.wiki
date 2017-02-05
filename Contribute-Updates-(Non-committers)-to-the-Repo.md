@@ -31,7 +31,7 @@ We recommend you download one of our **Tutorial Demo Template Zip Packages**. Th
 
 ### 2.1 Download Tutorial Demo Zip Packages
 
-#### Folks interested to Build Tutorial Series (Case 1)
+### Folks interested to Build Tutorial Series (Case 1)
 
 **Example template for Tutorial Series** includes all necessary folders (assets, images, data), tutorial intro file and 1 generic tutorial file that can be copied to acquire the necessary amount of tutorials in your series. You can also create a concepts tutorial since the page structure is similar to the rest of the procedure tutorials.
 
