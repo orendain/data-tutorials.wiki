@@ -33,11 +33,17 @@ The steps will be explained with the assumptions you know how to use github. If 
 
 ### 3\. Fix Issues with Existing Tutorials (Optional)
 
-1\. As you finish making changes to existing tutorials, verify that your updates satisfy the **contributor checklist**:
+As you finish making updates(fixing bugs, adding enhancements) to existing tutorials, verify that your updates satisfy the **contributor checklist**:
+
+- [ ] Tutorial(s) currently working are linked in `README.md` file located under `/big-data-tutorials/tutorials/`
+- [ ] Issue (a.k.a task) has been created
+- [ ] All Changes free of typos
+- [ ] Any images, datasets, or scripts are present in `/assets/` folder for the tutorial that was modified
+- [ ] You've successfully completed the tutorial with your fixes at least once
 
 ### 4\. Contribute Updates to the Repository
 
-1\. Once you are done making your changes to the repository, submit a **pull request** to the `master` branch of our `big-data-tutorials` repository using your forked repository. The `master` branch has the latest updates on all our projects.
+Once you are done making your changes to the repository, submit a **pull request** to the `master` branch of our `big-data-tutorials` repository using your forked repository. The `master` branch has the latest updates on all our projects.
 
 ### 5\. Committer Reviews Your Submission
 
