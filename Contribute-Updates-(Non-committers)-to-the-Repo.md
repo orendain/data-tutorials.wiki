@@ -35,7 +35,7 @@ The steps will be explained with the assumptions you know how to use github. If 
 
 1\. As you finish making changes to existing tutorials, verify that your updates satisfy the **contributor checklist**:
 
-### 4\. Contribute a Updates to the Repository
+### 4\. Contribute Updates to the Repository
 
 1\. Once you are done making your changes to the repository, submit a **pull request** to the `master` branch of our `big-data-tutorials` repository using your forked repository. The `master` branch has the latest updates on all our projects.
 
