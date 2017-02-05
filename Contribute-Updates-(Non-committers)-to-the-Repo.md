@@ -69,13 +69,17 @@ big-data-tutorials/tutorials/partner
 
 ### 3\. Fix Issues with an Existing Tutorial (Case)
 
-As you finish making updates(fixing bugs, adding enhancements) to existing tutorial, verify that your updates satisfy the **contributor checklist**:
+As you finish making updates(fixing bugs, adding enhancements, updating hdp/hdf version) to existing tutorial, verify that your tutorial updates satisfy the **contributor checklist**:
 
-- [ ] Tutorial(s) currently working are linked in `README.md` file located under `/big-data-tutorials/tutorials/`
-- [ ] Issue (a.k.a task) has been created
-- [ ] All Changes free of typos
-- [ ] Any images, datasets, or scripts are present in `/assets/` folder for the tutorial that was modified
-- [ ] You've successfully completed the tutorial with your fixes at least once
+1\. [ ] Issue (a.k.a task) created specifying tutorial needs to be updated for new platform version or bug(s) fixed
+
+2\. [ ] On your local machine in the forked repo, you made updates necessary for the tutorial 
+
+3\. [ ] Any images, datasets, or scripts are present in `/assets/` folder for the tutorial that was modified
+
+4\. [ ] You've successfully completed the tutorial with your fixes at least once
+
+5\. [ ] **Referenced the issue number** in the commit message
 
 ### 4\. Contribute Updates to the Repository
 
