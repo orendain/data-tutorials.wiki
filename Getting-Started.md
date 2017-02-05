@@ -16,7 +16,7 @@ Every tutorial should contain at least 9 sections:
 ## Outline
 
 - [Concepts](#concepts)
-- [Procedure](#procedure )
+- [Procedure](#procedure)
 - [Summary](#summary)
 - [Further Reading](#further-reading)
 - [Appendix](#appendix)
