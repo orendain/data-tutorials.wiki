@@ -76,19 +76,11 @@ The steps to actually complete the tutorial
 
 Do this
 
-download dataset
+ex: download dataset (shell script)
 
-~~~bash
-wget LINKME(/assets/data/dataset.csv)
-~~~
+ex: process data (sql script is an example)
 
-process data (sql script is an example)
-
-~~~sql
-CREATE TABLE dataset_example;
-~~~
-
-show visual of your step
+ex: show visual of your step
 
 ![picture_of_step1](/assets/tutorial/picture_of_step1.png)
 
