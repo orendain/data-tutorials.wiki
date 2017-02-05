@@ -23,5 +23,5 @@ Big Data Tutorials is an open source repository of tutorials. It's developed and
 ## How to begin Contributing to the Repo?
 
 Read through our quick guides:
-- 1\. Contribute Updates (Non-committers) to the Repo
+- 1\. [Contribute Updates (Non-committers) to the Repo](https://github.com/orendain/tutorials/wiki/Contribute-Updates-(Non-committers)-to-the-Repo)
 - 2\. How to Write a Tutorial
