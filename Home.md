@@ -1,4 +1,4 @@
-![HCC Community Logo](https://wiki.hortonworks.com/download/attachments/12060701/image2016-3-21%2010%3A56%3A55.png)
+![HCC Community Logo](http://hortonworks.com/wp-content/uploads/2016/03/logo-hcc.png)
 
 ## Big Data Tutorials
 
