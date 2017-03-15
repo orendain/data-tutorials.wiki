@@ -15,7 +15,7 @@ If you're looking to contribute a new tutorial, you've come to the right place! 
 
 ## Create A New Issue
 
-To make the community aware of the changes you plan on making, please [create a new issue](https://github.com/hortonworks/tutorials/issues/new) and outline what you'll be working on.
+To make the community aware of the changes you plan on making, please [create a new issue](https://github.com/hortonworks/big-data-tutorials/issues/new) and outline what you'll be working on.
 
 ## Fork The Repository And Make Changes
 
@@ -29,7 +29,7 @@ As you make updates to existing tutorials (fix bugs, add enhancements, update co
 
 ## Make A Pull Request
 
-Once the checklist above is satisfied, [make a pull request](https://github.com/orendain/big-data-tutorials/pulls).  A repository committer will then review your changes and the new tutorial will go live!
+Once the checklist above is satisfied, [make a pull request](https://github.com/hortonworks/big-data-tutorials/pulls).  A repository committer will then review your changes and the new tutorial will go live!
 
 ## Appendix A: New To Github?
 
