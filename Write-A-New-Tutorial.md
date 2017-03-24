@@ -5,7 +5,7 @@ The community has provided a format to follow, and corresponding templates to us
 ## Prerequisites
 
 -   Have experience with Markdown. If you are new to Markdown, visit [Appendix A: New To Markdown?](#appendix-a-new-to-markdown)
--   Be familiar with [Contributing Tutorial Updates](https://github.com/hortonworks/big-data-tutorials/wiki/Contribute-Tutorial-Updates)
+-   Be familiar with [Contributing Tutorial Updates](https://github.com/hortonworks/data-tutorials/wiki/Contribute-Tutorial-Updates)
 
 ## Outline
 
@@ -18,11 +18,11 @@ The community has provided a format to follow, and corresponding templates to us
 
 ## Create A New Issue
 
-So that the community can provide some feedback, it's a good idea to [create a new issue](https://github.com/hortonworks/big-data-tutorials/issues/new) and outline the tutorial you will be working on and what will be covered.
+So that the community can provide some feedback, it's a good idea to [create a new issue](https://github.com/hortonworks/data-tutorials/issues/new) and outline the tutorial you will be working on and what will be covered.
 
 ## Creating A Single Tutorial
 
-As a jumping off point, the community has put together a [tutorial template](https://github.com/hortonworks/big-data-tutorials/tree/master/tutorials/templates/tutorial-template).  You can also find it in your forked repository under the directory path `/tutorials/templates/tutorial-template`.
+As a jumping off point, the community has put together a [tutorial template](https://github.com/hortonworks/data-tutorials/tree/master/tutorials/templates/tutorial-template).  You can also find it in your forked repository under the directory path `/tutorials/templates/tutorial-template`.
 
 The template includes stubs and explanations of required sections as well as snippets of common Markdown you can use.  Feel free to copy this template and use it as a starting point for your new tutorial.
 
@@ -41,7 +41,7 @@ Your tutorial folder will look like this:
 
 If you find that your tutorial is taking a long time to go through as a reader, or if there are multiple concepts that would be better explained in seperate files, consider instead creating a tutorial _series_.  A tutorial _series_ is simply a collection of regular tutorials, though with a common use case or objective.  The first tutorial of a series should be an introduction.
 
-There is a [tutorial series template](https://github.com/hortonworks/big-data-tutorials/tree/master/tutorials/templates/tutorial-series-template) available.  You can also find it under the directory path `/tutorials/templates/tutorial-series-template`
+There is a [tutorial series template](https://github.com/hortonworks/data-tutorials/tree/master/tutorials/templates/tutorial-series-template) available.  You can also find it under the directory path `/tutorials/templates/tutorial-series-template`
 
 Your tutorial series folder will look like this:
 ```
