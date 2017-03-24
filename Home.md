@@ -1,35 +1,32 @@
-# Hortonworks Tutorials
+![HCC Community Logo](https://hortonworks.com/wp-content/uploads/2016/03/logo-hcc.png)
 
-This repository is intended to be the "source of truth" behind all of the tutorials on the Hortonworks site. We want to be able to keep track of our tutorials, and which versions of HDP they are ready for.
+## Data Tutorials
 
-If you would like to contribute a tutorial, fix an issue, or update a tutorial for a new version of HDP/HDF, please see the guides below.
+Hortonworks created **Data Tutorials** out of inspiration from the open source community for people can come together to learn Big Data through practical step-by-step tutorials.  Tutorials housed here are targetted at people of all skill levels.
 
-## Contribution Guides
+Tutorials are developed and maintained on Github and published onto the Hortonworks site.
 
-- [Tutorial Template](https://github.com/hortonworks/tutorials/wiki/Basic-New-Tutorial-Template)
-- [Guide to Writing and Contributing a Tutorial](https://github.com/hortonworks/tutorials/wiki/Guide-to-Writing-and-Contributing-a-Tutorial)
-- [Contributing Fixes to Tutorials (Non-committers)](https://github.com/hortonworks/tutorials/wiki/Contributing-Fixes-to-Tutorials-(Non-committers))
-- [Contributing Fixes to Tutorials (Committers)](https://github.com/hortonworks/tutorials/wiki/Contributing-Fixes-to-Tutorials-(Committers))
-- [Guide to Updating a Tutorial for New Versions](https://github.com/hortonworks/tutorials/wiki/Guide-to-Updating-Tutorials-for-New-Versions)
-- [Guide to Importing Tutorials](https://github.com/hortonworks/tutorials/wiki/Guide-to-Importing-Tutorials)
-- [**Checklist for Contributions**](https://github.com/hortonworks/tutorials/wiki/Checklist-for-Tutorial-Updates)
+## New To Big Data And Want To Learn?
 
-## Useful Info About Working with Git and GitHub
+Begin your journey by browsing the [tutorials directory](https://github.com/hortonworks/data-tutorials/tree/master/tutorials) of this Git repository, or head on over to the [recommended starting tutorial on the Hortonworks site](https://hortonworks.com/hadoop-tutorial/learning-the-ropes-of-the-hortonworks-sandbox).
 
-If you plan to make contributions to this repository you should read this!
+## Running Into Issues With Tutorials?
 
-- **[A Practical Guide for Working with Git and GitHub](https://github.com/hortonworks/tutorials/wiki/A-Practical-Guide-to-Git-and-GitHub/)**
+If you run into problems that prevent you from completing a tutorial, head on over to [Hortonworks Community Connection (HCC)](https://community.hortonworks.com/spaces/81/sandbox-track.html).  Plenty of people from the open source community are willing to lend a helping hand!
 
-## Issues with Tutorials
+If you are certain there is an issue with the tutorial, please [create a new issue on Github](https://github.com/hortonworks/data-tutorials/issues/new) and we will do our best to resolve it!
 
-If a tutorial doesn't seem to be working for you, or you think that it might be broken, head over to [Hortonworks Community Connection](https://community.hortonworks.com/spaces/81/sandbox-track.html?type=question) and ask a question. There are plenty of people there willing to lend a helping hand!
+## Interested In Contributing Updates Or New Tutorials?
 
-If you are certain there is an issue with the tutorial, please create an issue on the repository here and we will do our best to resolve it!
+Fix issues, help clarify topics, update a tutorial to be compatible with newest releases, or even create a brand new tutorial!
 
+-   [Contribute Tutorial Updates](https://github.com/hortonworks/data-tutorials/wiki/Contribute-Tutorial-Updates)
+-   [Write A New Tutorial](https://github.com/hortonworks/data-tutorials/wiki/Write-A-New-Tutorial)
 
-## Converting Tutorials
+If you'd rather simply suggest changes or fixes to make, or have an idea for a new tutorial you'd like to see, feel free to [create a new issue](https://github.com/hortonworks/data-tutorials/issues/new) and a community member will check it out.
 
-Frequently we will need to convert tutorials between HTML and Markdown. See below for guides for converting the different types of tutorials.
+## Already a Repo Committer?
 
-- [Converting From HTML to Markdown](https://github.com/hortonworks/tutorials/wiki/Guide-to-Importing-Tutorials)
-- [Converting from Markdown to HTML](https://github.com/hortonworks/tutorials/wiki/Converting-Markdown-to-HTML)
+Check out our guide for updating the repository with the community's latest changes:
+
+-   [Committer Guide](https://github.com/hortonworks/data-tutorials/wiki/Committer-Guide)
