@@ -1,6 +1,6 @@
 ## Introduction
 
-In this wiki, we cover how to use markdown and this repository to write a new article that you can easily post onto Hortonworks Community Connection (HCC).  By following the templates and instructions we provide, you'll be leveraging best practices for article writing and also write in a format that can be used to post on different blogs, including Hortonworks' tutorial site itself!
+In this wiki, we cover how to use markdown and this repository to write a new article that you can easily post onto Hortonworks Community Connection (HCC).  By following the template and instructions we provide, you'll be leveraging best practices for article writing and also write in a format that can be used to post on different blogs, including Hortonworks' tutorial site itself!
 
 ### Why Use Markdown and this Repository?
 
