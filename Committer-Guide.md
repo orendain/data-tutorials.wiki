@@ -46,10 +46,10 @@ tags: [docker, sandbox]
 
 First, make sure you're working with the latest, up-to-date repository changes.
 
-Run the build script, `build.sh`, located in the `/builder` directory.
+Run the build script, `build_tutorials.sh`, located in the `/builder` directory.
 
 ```
 cd builder
-./build.sh
+./build_tutorials.sh
 ```
-This script will run necessary pre-processes routines on tutorial markdown, process and generate tutorial HTML, and finally run post-process routines to assure that asset linking is correct and additional, helpful HTML markup is added.  When this process has finished, all processed tutorials will be found in the `/builder/output` directory as HTML files.
+This script will run necessary pre-processes routines on tutorial markdown, process and generate tutorial HTML, and finally run post-process routines to assure that asset linking is correct and additional, helpful HTML markup is added.  When this process has finished, all processed tutorials will be found in the `/builder/output/tutorials` directory as HTML files.
